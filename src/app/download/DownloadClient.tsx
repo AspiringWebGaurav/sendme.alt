@@ -40,8 +40,7 @@ export default function DownloadClient() {
 
       <main className="flex-1 w-full max-w-4xl mx-auto px-4 sm:px-6 py-10 sm:py-14 flex flex-col items-center justify-center text-center relative z-10">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono bg-emerald-500/10 text-emerald-600 dark:text-emerald-300 border border-emerald-500/25 mb-5">
-          <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-          <span>Production Release &bull; {APP_URLS.DESKTOP_VERSION}</span>
+          <span>Live &bull; {APP_URLS.DESKTOP_VERSION}</span>
         </div>
 
         <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-text-primary leading-tight">
@@ -67,7 +66,7 @@ export default function DownloadClient() {
             <span>
               {startingDownload
                 ? `Downloading ${APP_URLS.DESKTOP_SETUP_FILENAME}...`
-                : `Download ${APP_URLS.DESKTOP_SETUP_FILENAME} (${APP_URLS.DESKTOP_VERSION})`}
+                : `Download ${APP_URLS.DESKTOP_SETUP_FILENAME}`}
             </span>
           </a>
 
