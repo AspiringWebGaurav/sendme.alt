@@ -5,6 +5,9 @@ import { Footer } from '@/layout/Footer'
 import { Download, Globe, CheckCircle2, RefreshCw } from 'lucide-react'
 import { APP_URLS } from '@/core/urls'
 
+export const dynamic = 'force-static'
+export const revalidate = false
+
 export const metadata: Metadata = {
   title: 'Send2Me was uninstalled',
   description: 'Send2Me has been removed from your device. You can reinstall anytime or transfer files online.',
@@ -21,8 +24,6 @@ export const metadata: Metadata = {
 }
 
 export default function UninstalledPage() {
-  const downloadUrl = 'https://gphost.eu.cc/raw/send2me-desktop'
-
   return (
     <div className="min-h-screen flex flex-col bg-bg-primary text-text-primary selection:bg-purple-500/20 selection:text-purple-400">
       <Navbar variant="landing" />
@@ -37,16 +38,18 @@ export default function UninstalledPage() {
         </h1>
 
         <p className="text-sm sm:text-base text-text-secondary font-normal leading-relaxed mb-8 max-w-lg">
-          The desktop app and its local cache have been removed from your computer. You can reinstall the Windows desktop app anytime or continue sending files directly in your web browser.
+          The desktop app and its local cache have been removed from your computer. You can reinstall the Windows desktop app ({APP_URLS.DESKTOP_VERSION}) anytime or continue sending files directly in your web browser.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center gap-3.5 w-full sm:w-auto mb-10">
           <a
-            href={downloadUrl}
+            href={APP_URLS.DESKTOP_DOWNLOAD_URL}
+            download={APP_URLS.DESKTOP_SETUP_FILENAME}
+            data-downex-bypass="true"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-full bg-text-primary text-text-inverse font-semibold text-xs sm:text-sm hover:opacity-90 transition-opacity shadow-sm"
           >
             <Download className="w-4 h-4" />
-            Reinstall Desktop App
+            Reinstall Windows App ({APP_URLS.DESKTOP_VERSION})
           </a>
 
           <Link
@@ -63,7 +66,9 @@ export default function UninstalledPage() {
             <RefreshCw className="w-4 h-4 text-text-muted shrink-0 mt-0.5" />
             <div className="text-xs text-text-secondary leading-relaxed">
               <strong className="text-text-primary block font-medium mb-0.5">Zero Data Leftover Guarantee</strong>
-              Your encryption keys and local transfer logs were cleared per your uninstall options. Files you already received stay safely in your Downloads folder.
+              Your encryption keys and local transfer logs were cleared per your uninstall options. Need checksum verification? View{' '}
+              <Link href="/download" className="underline text-text-primary">download details</Link> or{' '}
+              <a href={APP_URLS.DESKTOP_PORTAL_URL} target="_blank" rel="noopener noreferrer" className="underline text-text-primary">send2me.apps.gauravpatil.site</a>.
             </div>
           </div>
         </div>

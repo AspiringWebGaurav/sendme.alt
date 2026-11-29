@@ -20,7 +20,7 @@ export function Logo({ size = 'sm', withLink = false }: LogoProps) {
  S
  </div>
  <span className={`font-semibold ${s.text} tracking-tight text-text-primary`}>
- sendme.alt
+ Send2Me
  </span>
  </div>
  )

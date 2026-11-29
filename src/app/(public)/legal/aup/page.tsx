@@ -4,15 +4,18 @@ import { legalConfig } from '../config';
 import { APP_URLS } from '@/core/urls';
 import { AlertOctagon, Bug, Skull, ShieldOff, Zap, Bot, Lock } from 'lucide-react';
 
+export const dynamic = 'force-static';
+export const revalidate = false;
+
 export const metadata: Metadata = {
-  title: 'Acceptable Use Policy | Sendme.alt',
-  description: 'Strict Acceptable Use Policy (AUP) establishing zero-tolerance rules against abuse.',
+  title: 'Acceptable Use Policy | Send2Me',
+  description: 'Strict Acceptable Use Policy (AUP) establishing zero-tolerance rules against abuse across Send2Me Web and Desktop.',
   alternates: {
     canonical: `${APP_URLS.BASE_URL}/legal/aup`,
   },
   openGraph: {
-    title: 'Acceptable Use Policy | Sendme.alt',
-    description: 'Strict Acceptable Use Policy (AUP) establishing zero-tolerance rules against abuse.',
+    title: 'Acceptable Use Policy | Send2Me',
+    description: 'Strict Acceptable Use Policy (AUP) establishing zero-tolerance rules against abuse across Send2Me Web and Desktop.',
     url: `${APP_URLS.BASE_URL}/legal/aup`,
   },
 }
@@ -118,7 +121,7 @@ export default function AcceptableUsePolicy() {
           Because we do not host user data, we cannot comply with takedown requests for specific files. However, we aggressively enforce IP-level bans against abusers of our signaling network.
         </p>
         <p className="mt-4 text-xs sm:text-sm text-text-secondary leading-relaxed">
-          If you receive dangerous files, immediately discard them and report the sender to your local cybersecurity authorities. To report critical network abuse or API exploitation, please alert our security team via our official GitHub repository. We cooperate fully with law enforcement regarding systemic network attacks.
+          If you receive dangerous files, immediately discard them and report the sender to your local cybersecurity authorities. To report critical network abuse, forged installer binaries, or API exploitation, contact <a href="mailto:hello@gauravpatil.site" className="underline text-text-primary">hello@gauravpatil.site</a> or alert our security team via our official GitHub repositories.
         </p>
       </LegalSection>
     </LegalPageLayout>

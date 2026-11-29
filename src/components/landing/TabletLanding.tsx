@@ -6,6 +6,7 @@ import Link from 'next/link'
 import { Github } from 'lucide-react'
 
 import { Navbar } from '@/layout/Navbar'
+import { APP_URLS, DEVELOPER_URLS } from '@/core/urls'
 
 export function TabletLanding() {
   return (
@@ -74,15 +75,19 @@ export function TabletLanding() {
               Receive File
             </Link>
 
-            <div 
-              className="flex-1 flex items-center justify-center gap-1.5 py-3 glass-panel text-text-muted rounded-full font-medium text-xs whitespace-nowrap border border-amber-500/30 bg-amber-500/5 cursor-not-allowed select-none"
-              title="PC App downloads are temporarily on hold for maintenance."
+            <a
+              href={APP_URLS.DESKTOP_DOWNLOAD_URL}
+              download={APP_URLS.DESKTOP_SETUP_FILENAME}
+              data-downex-bypass="true"
+              className="flex-1 flex items-center justify-center gap-2 py-3 glass-panel hover-glass text-text-primary rounded-full font-semibold text-sm whitespace-nowrap transition-all duration-300 cursor-pointer"
+              title="Download Send2Me v0.0.1 for Windows"
             >
-              <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse shrink-0" />
-              <Download className="w-3.5 h-3.5 text-amber-400 shrink-0" />
-              <span className="text-text-secondary">PC App</span>
-              <span className="text-[9px] font-bold tracking-wider uppercase px-1.5 py-0.5 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20">Maintenance</span>
-            </div>
+              <Download className="w-4 h-4 text-text-secondary shrink-0" />
+              <span className="inline-flex items-baseline gap-1.5">
+                <span>PC App</span>
+                <span className="text-xs font-medium text-text-muted">{APP_URLS.DESKTOP_VERSION}</span>
+              </span>
+            </a>
           </motion.div>
         </div>
 
@@ -117,16 +122,17 @@ export function TabletLanding() {
       {/* Footer */}
       <footer className="w-full flex flex-row items-center justify-between px-6 py-3 shrink-0 border-t border-border-subtle/60 relative z-10 glass-panel bg-bg-surface/40">
         <p className="text-xs text-text-secondary">
-          © {new Date().getFullYear()} sendme.alt · Made by{' '}
-          <a href="https://www.gauravpatil.online" target="_blank" rel="noopener noreferrer" className="font-semibold text-text-primary hover:text-purple-400 transition-colors">
+          © {new Date().getFullYear()} Send2Me · Made by{' '}
+          <a href={DEVELOPER_URLS.PORTFOLIO} target="_blank" rel="noopener noreferrer" className="font-semibold text-text-primary hover:text-purple-400 transition-colors">
             Gaurav Patil
           </a>
         </p>
         <div className="flex items-center gap-4 text-xs">
+          <Link href="/download" className="text-emerald-600 dark:text-emerald-400 font-medium hover:underline transition-colors">Windows App</Link>
           <Link href="/legal/privacy" target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-text-primary transition-colors">Privacy</Link>
           <Link href="/legal/terms" target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-text-primary transition-colors">Terms</Link>
           <Link href="/legal/aup" target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-text-primary transition-colors">Acceptable Use</Link>
-          <a href="https://github.com/AspiringWebGaurav" target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-text-primary transition-colors" title="GitHub">
+          <a href={DEVELOPER_URLS.GITHUB} target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-text-primary transition-colors" title="GitHub">
             <Github className="w-3.5 h-3.5" />
           </a>
         </div>

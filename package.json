@@ -2,7 +2,7 @@
   "name": "sendme-alt-rebuild",
   "version": "1.0.0",
   "description": "Blazing fast P2P file transfer for the web",
-  "author": "Gaurav Patil <https://gauravpatil.online>",
+  "author": "Gaurav Patil <https://gauravpatil.site>",
   "license": "MIT",
   "private": true,
   "scripts": {

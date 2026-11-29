@@ -1,6 +1,7 @@
 import { ImageResponse } from 'next/og'
 
-export const alt = 'Sendme.alt - Secure P2P File Transfer'
+export const dynamic = 'force-static'
+export const alt = 'Send2Me - Secure P2P File Transfer'
 export const size = {
  width: 1200,
  height: 630,
@@ -34,7 +35,7 @@ export default function Image() {
  justifyContent: 'center',
  }}
  >
- SENDME.ALT
+ SEND2ME
  </div>
  <div
  style={{

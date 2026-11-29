@@ -1,9 +1,10 @@
 'use client'
 
-import { Github, Globe } from "lucide-react"
+import { Github, Globe, Download } from "lucide-react"
 import Link from "next/link"
 import { ThemeToggle } from "@/components/ThemeToggle"
 import { Logo } from "@/components/Logo"
+import { DEVELOPER_URLS } from "@/core/urls"
 
 interface NavbarProps {
   variant?: "landing" | "app"
@@ -23,7 +24,7 @@ export function Navbar({ variant = "app" }: NavbarProps) {
           {variant === "landing" ? (
             <div className="flex items-center gap-2 sm:gap-3 lg:gap-4">
               <a 
-                href="https://github.com/AspiringWebGaurav" 
+                href={DEVELOPER_URLS.GITHUB} 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="p-2 sm:p-2.5 text-text-muted hover:text-text-primary rounded-full hover:bg-bg-elevated/60 transition-colors" 
@@ -32,7 +33,7 @@ export function Navbar({ variant = "app" }: NavbarProps) {
                 <Github className="w-4 h-4 sm:w-5 sm:h-5" />
               </a>
               <a 
-                href="https://www.gauravpatil.online" 
+                href={DEVELOPER_URLS.PORTFOLIO} 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="p-2 sm:p-2.5 text-text-muted hover:text-text-primary rounded-full hover:bg-bg-elevated/60 transition-colors" 
@@ -40,6 +41,15 @@ export function Navbar({ variant = "app" }: NavbarProps) {
               >
                 <Globe className="w-4 h-4 sm:w-5 sm:h-5" />
               </a>
+
+              <Link
+                href="/download"
+                className="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold text-emerald-700 dark:text-emerald-300 bg-emerald-500/10 hover:bg-emerald-500/15 border border-emerald-500/25 rounded-full transition-colors"
+                title="Download Send2Me v0.0.1 for Windows"
+              >
+                <Download className="w-3.5 h-3.5" />
+                <span>Windows App</span>
+              </Link>
               
               <Link 
                 href="/transfer?mode=receive" 

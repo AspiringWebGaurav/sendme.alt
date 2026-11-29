@@ -1,7 +1,7 @@
-const currentDate = new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+const currentDate = "November 29, 2026";
 
 export const legalConfig = {
   effectiveDate: currentDate,
   lastUpdated: currentDate,
-  companyName: "Sendme.alt",
+  companyName: "Send2Me",
 };

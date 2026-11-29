@@ -36,7 +36,7 @@ export const FEATURE_DETAILS: FeatureDetail[] = [
       'Automatic array buffer chunking & assembly',
       'High-speed throughput reaching LAN speeds'
     ],
-    description: 'Sendme.alt utilizes modern browser FileSystemWritableFileStream and WebRTC DataChannels. Instead of buffering entire files in browser memory, files are sliced into binary 64KB micro-chunks that stream continuously to the receiver without crashing low-memory devices.',
+    description: 'Send2Me utilizes modern browser FileSystemWritableFileStream and WebRTC DataChannels. Instead of buffering entire files in browser memory, files are sliced into binary 64KB micro-chunks that stream continuously to the receiver without crashing low-memory devices.',
     techDetails: 'WebSockets are only used for peer discovery signaling. Once the RTCDataChannel is opened with ordered binary streaming, data bypasses the server entirely.'
   },
   {
@@ -78,7 +78,7 @@ export const FEATURE_DETAILS: FeatureDetail[] = [
       'No account registration or email requirement',
       'Zero server maintenance or storage fees'
     ],
-    description: 'Traditional file sharing uploads your sensitive files to cloud storage buckets (S3, GCP) where they linger for days. Sendme.alt creates a direct real-time pipe between two browsers.',
+    description: 'Traditional file sharing uploads your sensitive files to cloud storage buckets (S3, GCP) where they linger for days. Send2Me creates a direct real-time pipe between two browsers.',
     techDetails: 'The backend WebSocket server only relays lightweight SDP (Session Description Protocol) offer/answer JSON payloads and ICE candidates.'
   },
   {
@@ -120,7 +120,7 @@ export const FEATURE_DETAILS: FeatureDetail[] = [
       'Standardized HTML5 File APIs',
       'Polyfilled RTCConfiguration setup'
     ],
-    description: 'Built entirely on standard W3C HTML5 APIs and standard WebRTC specifications, Sendme.alt allows a Linux user on Firefox to seamlessly send files to an iPhone user on Safari or a Windows user on Chrome.',
+    description: 'Built entirely on standard W3C HTML5 APIs and standard WebRTC specifications, Send2Me allows a Linux user on Firefox to seamlessly send files to an iPhone user on Safari or a Windows user on Chrome.',
     techDetails: 'Includes STUN fallback servers to navigate complex dual-stack IPv4/IPv6 networks across mobile cellular and Wi-Fi networks.'
   },
   {

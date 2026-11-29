@@ -6,6 +6,7 @@ import { ArrowRight, Lock, HardDrive, Zap, Shield, Download, Sparkles } from 'lu
 import Link from 'next/link'
 
 import { Navbar } from '@/layout/Navbar'
+import { APP_URLS, DEVELOPER_URLS } from '@/core/urls'
 import { FeatureDetailModal, FEATURE_DETAILS, FeatureDetail } from './FeatureDetailModal'
 
 export function MobileLanding() {
@@ -89,15 +90,17 @@ export function MobileLanding() {
               Receive File
             </Link>
 
-            <div 
-              className="flex items-center justify-center gap-1.5 px-4 py-2 glass-card text-text-muted text-[10px] rounded-full font-medium w-full border border-amber-500/30 bg-amber-500/5 cursor-not-allowed select-none"
-              title="PC App downloads are temporarily on hold for maintenance."
+            <Link
+              href="/download"
+              className="flex items-center justify-center gap-2 px-5 py-3 glass-panel active:bg-bg-elevated text-text-primary text-xs rounded-full font-bold w-full border border-border-subtle shadow-xs transition-transform active:scale-[0.98]"
+              title="Download Send2Me v0.0.1 for Windows"
             >
-              <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse shrink-0" />
-              <Download className="w-3.5 h-3.5 text-amber-400 shrink-0" />
-              <span className="text-text-secondary">PC App</span>
-              <span className="text-[9px] font-bold tracking-wider uppercase px-1.5 py-0.5 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20">Maintenance</span>
-            </div>
+              <Download className="w-3.5 h-3.5 text-text-secondary shrink-0" />
+              <span className="inline-flex items-baseline gap-1.5">
+                <span>PC App</span>
+                <span className="text-[11px] font-medium text-text-muted">{APP_URLS.DESKTOP_VERSION}</span>
+              </span>
+            </Link>
           </motion.div>
 
         </div>
@@ -131,12 +134,13 @@ export function MobileLanding() {
       {/* Transparent Mobile Footer */}
       <footer className="w-full flex flex-col items-center gap-1.5 px-4 py-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] shrink-0 border-t border-border-subtle/30 relative z-10 backdrop-blur-md bg-transparent">
         <div className="flex items-center justify-center gap-4 text-[11px] font-medium">
+          <Link href="/download" className="text-emerald-600 dark:text-emerald-400 font-semibold">Windows App</Link>
           <Link href="/legal/privacy" target="_blank" rel="noopener noreferrer" className="text-text-muted active:text-text-primary transition-colors">Privacy</Link>
           <Link href="/legal/terms" target="_blank" rel="noopener noreferrer" className="text-text-muted active:text-text-primary transition-colors">Terms</Link>
           <Link href="/legal/aup" target="_blank" rel="noopener noreferrer" className="text-text-muted active:text-text-primary transition-colors">Acceptable Use</Link>
         </div>
         <p className="text-[10px] text-text-muted">
-          Built by <a href="https://www.gauravpatil.online" target="_blank" rel="noopener noreferrer" className="font-semibold text-text-primary active:text-purple-400">Gaurav Patil</a> · <a href="https://github.com/AspiringWebGaurav" target="_blank" rel="noopener noreferrer" className="text-text-secondary">GitHub</a>
+          Built by <a href={DEVELOPER_URLS.PORTFOLIO} target="_blank" rel="noopener noreferrer" className="font-semibold text-text-primary active:text-purple-400">Gaurav Patil</a> · <a href={DEVELOPER_URLS.GITHUB} target="_blank" rel="noopener noreferrer" className="text-text-secondary">GitHub</a>
         </p>
       </footer>
 

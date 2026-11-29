@@ -9,25 +9,25 @@ const inter = Inter({ subsets: ['latin'] })
 export const metadata: Metadata = {
  metadataBase: new URL(APP_URLS.BASE_URL),
  title: {
- default: 'Sendme.alt — Secure P2P File Transfer',
- template: '%s | Sendme.alt'
+ default: 'Send2Me — Secure P2P File Transfer',
+ template: '%s | Send2Me'
  },
- description: 'Blazing fast peer-to-peer encrypted file transfer. No servers, no file limits, no sign-up required. Share files instantly across any device.',
- keywords: ['file transfer', 'p2p', 'peer-to-peer', 'encrypted', 'webrtc', 'send files', 'large files', 'secure transfer', 'zero knowledge'],
- authors: [{ name: 'Gaurav Patil', url: 'https://gauravpatil.online' }],
+ description: 'Blazing fast peer-to-peer encrypted file transfer and live folder sync. No servers, no file limits, no sign-up required. Available on Web and Windows.',
+ keywords: ['Send2Me', 'file transfer', 'p2p', 'peer-to-peer', 'encrypted', 'webrtc', 'send files', 'large files', 'secure transfer', 'zero knowledge'],
+ authors: [{ name: 'Gaurav Patil', url: 'https://gauravpatil.site' }],
  creator: 'Gaurav Patil',
  openGraph: {
  type: 'website',
  locale: 'en_US',
  url: APP_URLS.BASE_URL,
- title: 'Sendme.alt — Secure P2P File Transfer',
- description: 'Blazing fast peer-to-peer encrypted file transfer. No servers, no file limits, no sign-up required.',
- siteName: 'Sendme.alt',
+ title: 'Send2Me — Secure P2P File Transfer',
+ description: 'Blazing fast peer-to-peer encrypted file transfer and live folder sync. No servers, no file limits, no sign-up required.',
+ siteName: 'Send2Me',
  },
  twitter: {
  card: 'summary_large_image',
- title: 'Sendme.alt — Secure P2P File Transfer',
- description: 'Blazing fast peer-to-peer encrypted file transfer. No servers, no file limits, no sign-up required.',
+ title: 'Send2Me — Secure P2P File Transfer',
+ description: 'Blazing fast peer-to-peer encrypted file transfer and live folder sync. No servers, no file limits, no sign-up required.',
  creator: '@gauravpatil',
  },
  robots: {
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
  ],
  },
  appleWebApp: {
- title: 'Sendme.alt',
+ title: 'Send2Me',
  statusBarStyle: 'black-translucent',
  capable: true,
  },

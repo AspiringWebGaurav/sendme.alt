@@ -7,6 +7,7 @@ import { Github } from 'lucide-react'
 import Link from 'next/link'
 
 import { Navbar } from '@/layout/Navbar'
+import { APP_URLS, DEVELOPER_URLS } from '@/core/urls'
 import { FeatureDetailModal, FEATURE_DETAILS, FeatureDetail } from './FeatureDetailModal'
 
 export function DesktopLanding() {
@@ -78,15 +79,19 @@ export function DesktopLanding() {
               Receive File
             </Link>
 
-            <div 
-              className="flex items-center justify-center gap-2 px-5 py-3.5 glass-panel text-text-muted rounded-full font-medium whitespace-nowrap text-sm border border-amber-500/30 bg-amber-500/5 cursor-not-allowed select-none relative shadow-sm"
-              title="PC App downloads are temporarily on hold for maintenance. Web P2P transfer is fully available."
+            <a
+              href={APP_URLS.DESKTOP_DOWNLOAD_URL}
+              download={APP_URLS.DESKTOP_SETUP_FILENAME}
+              data-downex-bypass="true"
+              className="flex items-center justify-center gap-2 px-7 py-3.5 glass-panel hover-glass text-text-primary rounded-full font-semibold whitespace-nowrap transition-all duration-300 hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
+              title="Download Send2Me v0.0.1 for Windows (Send2MeSetup.exe • 33.05 MB)"
             >
-              <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse shrink-0" />
-              <Download className="w-4 h-4 text-amber-400 shrink-0" />
-              <span className="text-text-secondary">PC App</span>
-              <span className="text-[10px] font-bold tracking-wider uppercase px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20">Maintenance</span>
-            </div>
+              <Download className="w-4 h-4 text-text-secondary shrink-0" />
+              <span className="inline-flex items-baseline gap-1.5">
+                <span>PC App</span>
+                <span className="text-xs font-medium text-text-muted">{APP_URLS.DESKTOP_VERSION}</span>
+              </span>
+            </a>
           </motion.div>
         </div>
 
@@ -134,11 +139,10 @@ export function DesktopLanding() {
 
       {/* Footer */}
       <footer className="w-full flex items-center justify-between px-4 sm:px-6 lg:px-8 py-4 sm:py-5 shrink-0 border-t border-border-subtle/30 relative z-10 bg-transparent backdrop-blur-md">
-        <p className="text-xs sm:text-sm text-text-secondary">
-
-          © {new Date().getFullYear()} sendme.alt · Built by{' '}
+        <p className="text-xs sm:text-sm text-text-secondary whitespace-nowrap shrink-0">
+          © {new Date().getFullYear()} Send2Me · Built by{' '}
           <a 
-            href="https://www.gauravpatil.online" 
+            href={DEVELOPER_URLS.PORTFOLIO}
             target="_blank" 
             rel="noopener noreferrer" 
             className="font-semibold text-text-primary hover:text-purple-400 transition-colors"
@@ -146,12 +150,15 @@ export function DesktopLanding() {
             Gaurav Patil
           </a>
         </p>
-        <div className="flex items-center gap-5 text-xs">
+        <div className="flex items-center gap-5 text-xs sm:text-[13px] whitespace-nowrap shrink-0">
+          <Link href="/download" className="text-emerald-600 dark:text-emerald-400 font-medium hover:underline transition-colors">Windows App</Link>
+          <a href={APP_URLS.DESKTOP_PORTAL_URL} target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-text-primary transition-colors">Desktop Portal</a>
+          <a href={APP_URLS.APPS_HUB_URL} target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-text-primary transition-colors">Apps Hub</a>
           <Link href="/legal/privacy" target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-text-primary transition-colors">Privacy</Link>
           <Link href="/legal/terms" target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-text-primary transition-colors">Terms</Link>
           <Link href="/legal/aup" target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-text-primary transition-colors">Acceptable Use</Link>
-          <a href="https://github.com/AspiringWebGaurav" target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-text-primary transition-colors" title="GitHub">
-            <Github className="w-3.5 h-3.5" />
+          <a href={DEVELOPER_URLS.GITHUB} target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-text-primary transition-colors" title="GitHub">
+            <Github className="w-4 h-4" />
           </a>
         </div>
       </footer>

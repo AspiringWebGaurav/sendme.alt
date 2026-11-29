@@ -20,6 +20,7 @@ import {
   BookOpen
 } from 'lucide-react';
 import { Footer } from '@/layout/Footer';
+import { APP_URLS, DEVELOPER_URLS } from '@/core/urls';
 
 export function LegalHeader({ title }: { title: string }) {
   const pathname = usePathname()
@@ -156,7 +157,11 @@ export function LegalFooterNote() {
   return (
     <div className="mt-12 p-6 rounded-2xl glass-card border border-purple-500/20 bg-purple-500/5 text-xs sm:text-sm text-text-secondary leading-relaxed shadow-xs">
       <p className="font-semibold text-text-primary mb-1">⚖️ Legal Notice & Binding Agreement</p>
-      This document forms a legally binding agreement. By continuing to use <strong className="text-purple-600 dark:text-purple-400">{legalConfig.companyName}</strong>, you acknowledge that you have read, understood, and agreed to these terms in their entirety. For any legal inquiries or reports of security vulnerability, please contact the maintainers via our official GitHub repository.
+      This document forms a legally binding agreement governing <strong className="text-purple-600 dark:text-purple-400">{legalConfig.companyName}</strong> across{' '}
+      <a href={APP_URLS.BASE_URL} className="underline hover:text-text-primary">send2me.eu.cc</a> and the Windows Desktop Client portal at{' '}
+      <a href={APP_URLS.DESKTOP_PORTAL_URL} target="_blank" rel="noopener noreferrer" className="underline hover:text-text-primary">send2me.apps.gauravpatil.site</a>. For legal inquiries or security disclosures, contact{' '}
+      <a href="mailto:hello@gauravpatil.site" className="underline hover:text-text-primary">hello@gauravpatil.site</a> or visit{' '}
+      <a href={DEVELOPER_URLS.PORTFOLIO} target="_blank" rel="noopener noreferrer" className="underline hover:text-text-primary">gauravpatil.site</a>.
     </div>
   );
 }
@@ -284,11 +289,13 @@ export function LegalPageLayout({
         <div className="lg:col-span-9 space-y-6 sm:space-y-8 min-w-0 flex flex-col">
           {children}
           <LegalFooterNote />
-          <div className="pt-8 mt-12 border-t border-border-subtle/40">
-            <Footer />
-          </div>
         </div>
 
+      </div>
+
+      {/* Full-Width Symmetrical Legal Footer */}
+      <div className="mt-12">
+        <Footer />
       </div>
 
       {/* Floating Bottom Progress Pill on Desktop */}

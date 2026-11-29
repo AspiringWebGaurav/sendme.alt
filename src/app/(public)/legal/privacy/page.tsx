@@ -4,15 +4,18 @@ import { legalConfig } from '../config';
 import { APP_URLS } from '@/core/urls';
 import { UserCheck, EyeOff, FileQuestion, History, Lock, Server, Cpu, ShieldCheck } from 'lucide-react';
 
+export const dynamic = 'force-static';
+export const revalidate = false;
+
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Sendme.alt',
-  description: 'Strict Zero-Knowledge architecture and data handling practices for Sendme.alt.',
+  title: 'Privacy Policy | Send2Me',
+  description: 'Strict Zero-Knowledge peer-to-peer architecture and privacy practices for Send2Me (Web & Windows Desktop).',
   alternates: {
     canonical: `${APP_URLS.BASE_URL}/legal/privacy`,
   },
   openGraph: {
-    title: 'Privacy Policy | Sendme.alt',
-    description: 'Strict Zero-Knowledge architecture and data handling practices for Sendme.alt.',
+    title: 'Privacy Policy | Send2Me',
+    description: 'Strict Zero-Knowledge peer-to-peer architecture and privacy practices for Send2Me (Web & Windows Desktop).',
     url: `${APP_URLS.BASE_URL}/legal/privacy`,
   },
 }
@@ -116,10 +119,10 @@ export default function PrivacyPolicy() {
 
       <LegalSection id="infrastructure" title={SECTIONS[4].title}>
         <p className="text-text-secondary leading-relaxed">
-          To protect our signaling servers against abuse (e.g., DDoS attacks) and ensure service availability, our hosting providers may automatically collect standard web server logs.
+          To protect our signaling servers against abuse (e.g., DDoS attacks) and ensure service availability, our hosting providers may automatically collect standard web server request logs.
         </p>
         <p className="mt-4 text-text-secondary leading-relaxed">
-          This may include anonymized IP addresses, rate-limiting counters, and HTTP request headers. This data is strictly used for security, diagnostic, and performance purposes, is isolated from the file transfer process, and is routinely purged.
+          On the native Windows Desktop Client, anonymous update checks query <code className="font-mono text-xs">https://gphost.eu.cc/api/v1/releases/send2me/latest</code> carrying zero transferred filenames, user documents, or transfer logs. Local settings and peer pairing state reside strictly inside <code className="font-mono text-xs">%APPDATA%\send2me</code> and uninstallation completes silently without browser popups.
         </p>
       </LegalSection>
 

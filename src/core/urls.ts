@@ -1,10 +1,10 @@
 /**
- * sendme.alt - Dynamic URL Configuration
+ * Send2Me - Dynamic URL Configuration
  * Copyright (c) 2026 Gaurav Patil
  * Licensed under MIT License
- * https://gauravpatil.online
- * 
- * Centralized URL management - No hardcoded URLs
+ * https://gauravpatil.site
+ *
+ * Centralized URL management
  * All URLs are configurable via environment variables
  */
 
@@ -17,24 +17,40 @@
  * Used for: metadata, canonical URLs, OG tags
  */
 export const APP_URLS = {
- /**
- * Main application base URL
- * Env: NEXT_PUBLIC_BASE_URL
- */
- BASE_URL: process.env.NEXT_PUBLIC_BASE_URL || 'https://send2me.eu.cc',
- 
- /**
- * App name for display purposes
- * Env: NEXT_PUBLIC_APP_NAME
- */
- APP_NAME: process.env.NEXT_PUBLIC_APP_NAME || 'sendme.alt',
- 
- /**
- * App description for SEO
- * Env: NEXT_PUBLIC_APP_DESCRIPTION
- */
- APP_DESCRIPTION: process.env.NEXT_PUBLIC_APP_DESCRIPTION || 
- 'Blazing fast peer-to-peer file transfer. Send files up to 10GB directly between devices.',
+  /**
+   * Main application base URL
+   * Env: NEXT_PUBLIC_BASE_URL
+   */
+  BASE_URL: process.env.NEXT_PUBLIC_BASE_URL || 'https://send2me.eu.cc',
+
+  /**
+   * App name for display purposes
+   * Env: NEXT_PUBLIC_APP_NAME
+   */
+  APP_NAME: process.env.NEXT_PUBLIC_APP_NAME || 'Send2Me',
+
+  /**
+   * App description for SEO
+   * Env: NEXT_PUBLIC_APP_DESCRIPTION
+   */
+  APP_DESCRIPTION:
+    process.env.NEXT_PUBLIC_APP_DESCRIPTION ||
+    'Blazing fast peer-to-peer file transfer and live folder sync. Send files up to 10GB directly between devices.',
+
+  /**
+   * Official Production Windows Desktop Installer (v0.0.1 Base) hosted on GPHost R2
+   */
+  DESKTOP_DOWNLOAD_URL:
+    process.env.NEXT_PUBLIC_DESKTOP_DOWNLOAD_URL || 'https://gphost.eu.cc/raw/send2me-desktop',
+  DESKTOP_SHARE_URL:
+    process.env.NEXT_PUBLIC_DESKTOP_SHARE_URL || 'https://gphost.eu.cc/f/send2me-desktop',
+  DESKTOP_PORTAL_URL:
+    process.env.NEXT_PUBLIC_DESKTOP_PORTAL_URL || 'https://send2me.apps.gauravpatil.site',
+  APPS_HUB_URL: 'https://apps.gauravpatil.site',
+  DESKTOP_SETUP_FILENAME: 'Send2MeSetup.exe',
+  DESKTOP_VERSION: 'v0.0.1',
+  DESKTOP_SIZE_LABEL: '33.05 MB',
+  DESKTOP_SHA256: '80e56ad7290dad0563cde843d035488c56cebae4f32dd651da3ad22c2e296148',
 } as const
 
 // ============================================================================
@@ -42,29 +58,34 @@ export const APP_URLS = {
 // ============================================================================
 
 export const DEVELOPER_URLS = {
- /**
- * Developer's portfolio website
- * Env: NEXT_PUBLIC_DEVELOPER_URL
- */
- PORTFOLIO: process.env.NEXT_PUBLIC_DEVELOPER_URL || 'https://www.gauravpatil.online',
- 
- /**
- * Developer's GitHub profile
- * Env: NEXT_PUBLIC_DEVELOPER_GITHUB
- */
- GITHUB: process.env.NEXT_PUBLIC_DEVELOPER_GITHUB || 'https://github.com/AspiringWebGaurav',
- 
- /**
- * Developer's Twitter handle (without @)
- * Env: NEXT_PUBLIC_DEVELOPER_TWITTER
- */
- TWITTER_HANDLE: process.env.NEXT_PUBLIC_DEVELOPER_TWITTER || 'gauravpatil',
- 
- /**
- * Developer's name for display
- * Env: NEXT_PUBLIC_DEVELOPER_NAME
- */
- NAME: process.env.NEXT_PUBLIC_DEVELOPER_NAME || 'Gaurav Patil',
+  /**
+   * Developer's portfolio website
+   * Env: NEXT_PUBLIC_DEVELOPER_URL
+   */
+  PORTFOLIO: process.env.NEXT_PUBLIC_DEVELOPER_URL || 'https://gauravpatil.site',
+
+  /**
+   * Developer's GitHub profile
+   * Env: NEXT_PUBLIC_DEVELOPER_GITHUB
+   */
+  GITHUB: process.env.NEXT_PUBLIC_DEVELOPER_GITHUB || 'https://github.com/AspiringWebGaurav',
+
+  /**
+   * Native Rust Desktop source repository
+   */
+  DESKTOP_GITHUB: 'https://github.com/AspiringWebGaurav/send2me-rust-app',
+
+  /**
+   * Developer's Twitter handle (without @)
+   * Env: NEXT_PUBLIC_DEVELOPER_TWITTER
+   */
+  TWITTER_HANDLE: process.env.NEXT_PUBLIC_DEVELOPER_TWITTER || 'gauravpatil',
+
+  /**
+   * Developer's name for display
+   * Env: NEXT_PUBLIC_DEVELOPER_NAME
+   */
+  NAME: process.env.NEXT_PUBLIC_DEVELOPER_NAME || 'Gaurav Patil',
 } as const
 
 // ============================================================================

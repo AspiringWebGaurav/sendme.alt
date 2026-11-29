@@ -1,0 +1,9 @@
+tests/
+playwright-report/
+test-results/
+playwright.config.ts
+vitest.config.mts
+*.log
+.env*.local
+.vscode/
+.git/

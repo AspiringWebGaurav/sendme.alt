@@ -1,6 +1,6 @@
 {
-    "name": "Sendme.alt - Secure P2P File Transfer",
-    "short_name": "Sendme.alt",
+    "name": "Send2Me - Secure P2P File Transfer",
+    "short_name": "Send2Me",
     "description": "Blazing fast peer-to-peer encrypted file transfer. No servers, no file limits, no sign-up required.",
     "start_url": "/",
     "id": "/",
