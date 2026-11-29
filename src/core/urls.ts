@@ -45,7 +45,7 @@ export const APP_URLS = {
   DESKTOP_SHARE_URL:
     process.env.NEXT_PUBLIC_DESKTOP_SHARE_URL || 'https://gphost.eu.cc/f/send2me-desktop',
   DESKTOP_PORTAL_URL:
-    process.env.NEXT_PUBLIC_DESKTOP_PORTAL_URL || 'https://send2me.apps.gauravpatil.site',
+    process.env.NEXT_PUBLIC_DESKTOP_PORTAL_URL || 'https://s2m.apps.gauravpatil.site',
   APPS_HUB_URL: 'https://apps.gauravpatil.site',
   DESKTOP_SETUP_FILENAME: 'Send2MeSetup.exe',
   DESKTOP_VERSION: 'v0.0.1',

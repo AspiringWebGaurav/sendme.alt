@@ -37,7 +37,7 @@ export default function TermsOfService() {
       <LegalSection id="acceptance" title={SECTIONS[0].title}>
         <p className="text-base sm:text-lg leading-relaxed">
           By accessing and using <strong className="text-purple-600 dark:text-purple-400">{legalConfig.companyName}</strong> via{' '}
-          <code className="font-mono text-xs">https://send2me.eu.cc</code>, <code className="font-mono text-xs">https://send2me.apps.gauravpatil.site</code>, or the native Windows Desktop Client (collectively, &quot;Service&quot;), you enter into a legally binding agreement to abide by these Terms of Service. If you do not agree with any provision of these terms, you must immediately cease use of the Service.
+          <code className="font-mono text-xs">https://send2me.eu.cc</code>, <code className="font-mono text-xs">https://s2m.apps.gauravpatil.site</code>, or the native Windows Desktop Client (collectively, &quot;Service&quot;), you enter into a legally binding agreement to abide by these Terms of Service. If you do not agree with any provision of these terms, you must immediately cease use of the Service.
         </p>
       </LegalSection>
 
@@ -87,7 +87,7 @@ export default function TermsOfService() {
         <p className="text-text-secondary leading-relaxed">
           The official Windows Desktop installer (<code className="font-mono text-xs">{APP_URLS.DESKTOP_SETUP_FILENAME}</code>, {APP_URLS.DESKTOP_VERSION}) is distributed strictly via{' '}
           <a href={APP_URLS.DESKTOP_DOWNLOAD_URL} className="underline text-text-primary">https://gphost.eu.cc/raw/send2me-desktop</a>,{' '}
-          <a href={APP_URLS.DESKTOP_PORTAL_URL} target="_blank" rel="noopener noreferrer" className="underline text-text-primary">https://send2me.apps.gauravpatil.site</a>, and <code className="font-mono text-xs">https://send2me.eu.cc</code> with verified SHA-256 checksum:
+          <a href={APP_URLS.DESKTOP_PORTAL_URL} target="_blank" rel="noopener noreferrer" className="underline text-text-primary">https://s2m.apps.gauravpatil.site</a>, and <code className="font-mono text-xs">https://send2me.eu.cc</code> with verified SHA-256 checksum:
         </p>
         <div className="font-mono text-xs break-all bg-bg-surface border border-border-strong p-3.5 rounded-xl text-text-primary mt-3 select-all">
           {APP_URLS.DESKTOP_SHA256}

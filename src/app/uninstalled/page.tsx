@@ -68,7 +68,7 @@ export default function UninstalledPage() {
               <strong className="text-text-primary block font-medium mb-0.5">Zero Data Leftover Guarantee</strong>
               Your encryption keys and local transfer logs were cleared per your uninstall options. Need checksum verification? View{' '}
               <Link href="/download" className="underline text-text-primary">download details</Link> or{' '}
-              <a href={APP_URLS.DESKTOP_PORTAL_URL} target="_blank" rel="noopener noreferrer" className="underline text-text-primary">send2me.apps.gauravpatil.site</a>.
+              <a href={APP_URLS.DESKTOP_PORTAL_URL} target="_blank" rel="noopener noreferrer" className="underline text-text-primary">s2m.apps.gauravpatil.site</a>.
             </div>
           </div>
         </div>

@@ -159,7 +159,7 @@ export function LegalFooterNote() {
       <p className="font-semibold text-text-primary mb-1">⚖️ Legal Notice & Binding Agreement</p>
       This document forms a legally binding agreement governing <strong className="text-purple-600 dark:text-purple-400">{legalConfig.companyName}</strong> across{' '}
       <a href={APP_URLS.BASE_URL} className="underline hover:text-text-primary">send2me.eu.cc</a> and the Windows Desktop Client portal at{' '}
-      <a href={APP_URLS.DESKTOP_PORTAL_URL} target="_blank" rel="noopener noreferrer" className="underline hover:text-text-primary">send2me.apps.gauravpatil.site</a>. For legal inquiries or security disclosures, contact{' '}
+      <a href={APP_URLS.DESKTOP_PORTAL_URL} target="_blank" rel="noopener noreferrer" className="underline hover:text-text-primary">s2m.apps.gauravpatil.site</a>. For legal inquiries or security disclosures, contact{' '}
       <a href="mailto:hello@gauravpatil.site" className="underline hover:text-text-primary">hello@gauravpatil.site</a> or visit{' '}
       <a href={DEVELOPER_URLS.PORTFOLIO} target="_blank" rel="noopener noreferrer" className="underline hover:text-text-primary">gauravpatil.site</a>.
     </div>

@@ -108,7 +108,7 @@ export default function DownloadClient() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 underline hover:text-text-primary transition-colors"
           >
-            <span>send2me.apps.gauravpatil.site</span>
+            <span>s2m.apps.gauravpatil.site</span>
             <ExternalLink className="w-3 h-3" />
           </a>
         </div>
