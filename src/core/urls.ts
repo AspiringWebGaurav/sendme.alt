@@ -49,8 +49,8 @@ export const APP_URLS = {
   APPS_HUB_URL: 'https://apps.gauravpatil.site',
   DESKTOP_SETUP_FILENAME: 'Send2MeSetup.exe',
   DESKTOP_VERSION: 'v0.0.1',
-  DESKTOP_SIZE_LABEL: '33.05 MB',
-  DESKTOP_SHA256: '80e56ad7290dad0563cde843d035488c56cebae4f32dd651da3ad22c2e296148',
+  DESKTOP_SIZE_LABEL: '33.16 MB',
+  DESKTOP_SHA256: 'fca7e622852a25e4b4d7f0a7177a8c9d1dbb291872d16f76d5c191451e674bbc',
 } as const
 
 // ============================================================================

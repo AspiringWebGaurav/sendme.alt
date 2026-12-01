@@ -8,8 +8,9 @@ import {
   Zap,
   Lock,
   Globe,
-  PauseCircle,
+  Download,
 } from 'lucide-react'
+import { APP_URLS } from '@/core/urls'
 
 export default function DownloadClient() {
   return (
@@ -20,8 +21,8 @@ export default function DownloadClient() {
       <Navbar variant="landing" />
 
       <main className="flex-1 w-full max-w-4xl mx-auto px-4 sm:px-6 py-10 sm:py-14 flex flex-col items-center justify-center text-center relative z-10">
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono bg-amber-500/10 text-amber-600 dark:text-amber-300 border border-amber-500/25 mb-5">
-          <span>Download Temporarily Down</span>
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono bg-emerald-500/10 text-emerald-600 dark:text-emerald-300 border border-emerald-500/25 mb-5">
+          <span>Windows 10/11 x64 &bull; {APP_URLS.DESKTOP_VERSION}</span>
         </div>
 
         <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-text-primary leading-tight">
@@ -29,19 +30,18 @@ export default function DownloadClient() {
         </h1>
 
         <p className="mt-3 text-sm sm:text-base text-text-secondary max-w-xl leading-relaxed">
-          The Windows desktop download is temporarily unavailable while a fresh build is in progress. Web transfers remain live in your browser.
+          Direct peer-to-peer file transfers up to 10GB and live folder sync powered by Rust, Tauri, and Iroh QUIC. Zero cloud storage and zero signups.
         </p>
 
         <div className="mt-6 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 w-full max-w-xl">
-          <button
-            type="button"
-            disabled
-            aria-disabled="true"
-            className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-amber-500/10 text-amber-600 dark:text-amber-300 border border-amber-500/30 font-semibold text-sm cursor-not-allowed"
+          <a
+            href={APP_URLS.DESKTOP_DOWNLOAD_URL}
+            download={APP_URLS.DESKTOP_SETUP_FILENAME}
+            className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm shadow-lg transition-all"
           >
-            <PauseCircle className="w-4 h-4" />
-            <span>Windows Download Temporarily Down</span>
-          </button>
+            <Download className="w-4 h-4" />
+            <span>Download for Windows ({APP_URLS.DESKTOP_SIZE_LABEL})</span>
+          </a>
 
           <Link
             href="/transfer?mode=send"
